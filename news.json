@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-11-27",
+      "chip": "Manufacturing",
+      "title": "Tesla files to buy into EMAG, the German gear-machine maker",
+      "summary": "Tesla has notified Germany's Federal Cartel Office of plans to acquire EMAG, a machine builder near Stuttgart whose equipment produces drive systems for humanoid robots, Reuters reports. Deal terms were not disclosed, Tesla declined to comment and EMAG did not immediately respond.",
+      "source": "Reuters",
+      "date": "27 Nov 2026",
+      "url": "https://live.euronext.com/en/financial-news/tesla-plans-acquire-german-manufacturing-systems-group-emag",
+      "art": "dark",
+      "artTitle": "Tesla buys gear tech"
+    },
+    {
       "iso": "2026-11-23",
       "chip": "Components",
       "title": "coprod raises $6M to sell robots as plug-in modules",
