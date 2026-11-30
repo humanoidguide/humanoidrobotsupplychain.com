@@ -14,6 +14,17 @@
       "artTitle": "Tesla buys gear tech"
     },
     {
+      "iso": "2026-11-26",
+      "chip": "Sensors",
+      "title": "RoboSense’s robot lidar shipments jump fivefold",
+      "summary": "RoboSense shipped about 427,800 lidar units for robotics and other non-automotive uses in the first nine months of 2026, up 423% year on year, and Q3 revenue rose 65.2% to RMB672.7 million, according to the company. It says its Space Camera, pitched as eyes for humanoids, is being validated by several unnamed humanoid makers and North American AI model developers.",
+      "source": "RoboSense (PR Newswire)",
+      "date": "26 Nov 2026",
+      "url": "https://www.prnewswire.com/apac/news-releases/robosense-reports-third-quarter-2026-unaudited-financial-results-with-robotics-lidar-sales-volume-ranking-no-1-globally-302951010.html",
+      "image": "https://mmx.prnewswire.com/media/MS2043272/20261125220759EST_image_1.jpg?id=OA3101628&p=medium",
+      "credit": "Image © RoboSense"
+    },
+    {
       "iso": "2026-11-23",
       "chip": "Components",
       "title": "coprod raises $6M to sell robots as plug-in modules",
