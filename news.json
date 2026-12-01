@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-11-30",
+      "chip": "Trade Policy",
+      "title": "China puts big humanoids and their know-how under export licence",
+      "summary": "From 29 December, Chinese firms will need a Commerce Ministry licence to export legged or wheeled humanoids weighing at least 80 kg with battery, along with certain robotic joints, legged-robot operating systems, data and training systems and dexterous-hand technology, CNBC reports. Beijing cites national security; Omdia notes Chinese suppliers dominate humanoid hardware.",
+      "source": "CNBC",
+      "date": "30 Nov 2026",
+      "url": "https://cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "art": "yellow",
+      "artTitle": "China gates robot exports"
+    },
+    {
       "iso": "2026-11-27",
       "chip": "Manufacturing",
       "title": "Tesla files to buy EMAG, the German gear-machine maker",
