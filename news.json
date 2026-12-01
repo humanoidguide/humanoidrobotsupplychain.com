@@ -3,6 +3,28 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-01",
+      "chip": "Semiconductors",
+      "title": "XPeng opens its Turing chip to other robot makers",
+      "summary": "Every car XPeng now sells runs on its in-house Turing chip instead of Nvidia silicon, and the same chip will power its IRON humanoid, president Brian Gu told CNBC. Gu said XPeng is open to selling the chip to robotics companies through its new XPENG AI Engineering unit, though he named no robot customers – Volkswagen is the only outside buyer so far.",
+      "source": "CNBC",
+      "date": "1 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html",
+      "art": "green",
+      "artTitle": "Turing for hire"
+    },
+    {
+      "iso": "2026-12-01",
+      "chip": "Rare Earths",
+      "title": "Energy Fuels gets its terbium cleared for magnets",
+      "summary": "An unnamed Japanese magnet maker has validated Energy Fuels' high-purity terbium oxide – the heavy rare earth that keeps permanent magnets working at high temperatures – for high-performance magnets used in robotics, automotive and defense, according to the company. The Utah producer plans commercial-scale terbium and dysprosium output by early 2028, with alloy also earmarked for Vacuumschmelze's magnet plants if its pending acquisition of VAC closes.",
+      "source": "Energy Fuels (PR Newswire)",
+      "date": "1 Dec 2026",
+      "url": "https://prnewswire.com/news-releases/energy-fuels-achieves-two-key-heavy-rare-earth-milestones-302953406.html",
+      "art": "yellow",
+      "artTitle": "Heavy rare earths"
+    },
+    {
       "iso": "2026-11-30",
       "chip": "Trade Policy",
       "title": "China puts big humanoids and their know-how under export licence",
