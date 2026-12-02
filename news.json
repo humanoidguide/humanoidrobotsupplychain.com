@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-01",
+      "chip": "End Effectors",
+      "title": "Proception's hands are $50,000 of its $65,000 robot",
+      "summary": "Proception has started shipping Pro-1, a 59-DoF two-armed research robot sold with a pair of its 20-DoF, tendon-driven ProHand Gen 2 hands, which alone retail for $50,000, according to The Robot Report. The hands use tendon materials from US polymer suppliers and are assembled and calibrated in California, with six times the thermal margin of the previous generation, according to Proception.",
+      "source": "The Robot Report",
+      "date": "1 Dec 2026",
+      "url": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+      "art": "dark",
+      "artTitle": "Hands First"
+    },
+    {
+      "iso": "2026-12-01",
       "chip": "Semiconductors",
       "title": "XPeng opens its Turing chip to other robot makers",
       "summary": "Every car XPeng now sells runs on its in-house Turing chip instead of Nvidia silicon, and the same chip will power its IRON humanoid, president Brian Gu told CNBC. Gu said XPeng is open to selling the chip to robotics companies through its new XPENG AI Engineering unit, though he named no robot customers; the only outside chip user CNBC names is investor Volkswagen, in its China-market cars.",
