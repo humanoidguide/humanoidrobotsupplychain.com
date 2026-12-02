@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-01",
+      "chip": "Semiconductors",
+      "title": "NVIDIA's IGX Thor clears a TÜV safety audit",
+      "summary": "TÜV Rheinland has certified NVIDIA's IGX Thor system-on-a-chip for IEC 61508 functional-safety conformity, according to NVIDIA, which pairs the chip with safety software in its Halos platform for robot makers. NVIDIA says Agility is building IGX Thor and Halos into Digit 5's human-detection safety system; the certificate covers the chip, so robot makers must still certify their complete machines.",
+      "source": "NVIDIA",
+      "date": "1 Dec 2026",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtcdc-robotics-corp-blog-1920x1080-1-1280x720.jpg",
+      "credit": "Image © NVIDIA"
+    },
+    {
+      "iso": "2026-12-01",
       "chip": "End Effectors",
       "title": "Proception's hands are $50,000 of its $65,000 robot",
       "summary": "Proception has started shipping Pro-1, a 59-DoF two-armed research robot sold with a pair of its 20-DoF, tendon-driven ProHand Gen 2 hands, which alone retail for $50,000, according to The Robot Report. The hands use tendon materials from US polymer suppliers and are assembled and calibrated in California, with six times the thermal margin of the previous generation, according to Proception.",
