@@ -3,6 +3,28 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-04",
+      "chip": "Trade Policy",
+      "title": "FCC rule pushes robots toward 65% US-made parts",
+      "summary": "Under the FCC's July addition of foreign-produced robotic devices to its Covered List, robots generally need to be built in the US with more than 65% of component cost of US origin, rising to 75% for deliveries from 2029, according to Interact Analysis, which says the rule now covers most mobile robots. Foreign makers can apply to the Department of Defense for conditional approval until 1 January 2028, and the firm expects overseas battery packs to push builders toward domestic pack suppliers.",
+      "source": "Robotics 24/7",
+      "date": "4 Dec 2026",
+      "url": "https://www.robotics247.com/article/report-fcc-ruling-lowers-mobile-robot-market-outlook",
+      "art": "dark",
+      "artTitle": "65% made in USA"
+    },
+    {
+      "iso": "2026-12-03",
+      "chip": "Semiconductors",
+      "title": "e-con builds a Jetson Thor brain box for humanoids",
+      "summary": "Embedded-vision maker e-con Systems will launch Darsi Ultra at CES 2027, an edge AI computer built on NVIDIA's Jetson Thor T5000 module with up to 2,070 FP4 TFLOPS and inputs for as many as 16 GMSL2/GMSL3 cameras, according to the company. Humanoids and physical AI head its list of target platforms; pricing and shipping dates have not been announced.",
+      "source": "The Robot Report",
+      "date": "3 Dec 2026",
+      "url": "https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/",
+      "art": "yellow",
+      "artTitle": "Thor in a box"
+    },
+    {
       "iso": "2026-12-02",
       "chip": "Batteries",
       "title": "Samsung's humanoid gets two swappable packs of SDI cells",
