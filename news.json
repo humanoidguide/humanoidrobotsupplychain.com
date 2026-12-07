@@ -26,6 +26,17 @@
     },
     {
       "iso": "2026-12-02",
+      "chip": "Sensors",
+      "title": "Cognex closes its $500M RealSense deal",
+      "summary": "Cognex has completed its roughly $500 million cash purchase of RealSense, the Intel spin-out whose depth cameras give robot arms and mobile robots their 3D vision, The Robot Report reports. RealSense now expects more than $90 million in 2026 revenue – above the range Cognex cited in September – and Cognex's CEO says the unit will keep considerable autonomy.",
+      "source": "The Robot Report",
+      "date": "2 Dec 2026",
+      "url": "https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/",
+      "art": "green",
+      "artTitle": "Robot eyes change hands"
+    },
+    {
+      "iso": "2026-12-02",
       "chip": "Batteries",
       "title": "Samsung's humanoid gets two swappable packs of SDI cells",
       "summary": "Samsung's in-house humanoid is reportedly designed around two battery packs it can swap on its own, each holding about 40 Samsung SDI 2170 cylindrical cells for a combined 1.4–1.6 kWh, according to The Elec citing industry sources. Estimated runtime is 2–4 hours with roughly 10-minute swaps near a charger; it is not yet clear whether the robot can keep working mid-swap.",
