@@ -59,6 +59,17 @@
     },
     {
       "iso": "2026-12-01",
+      "chip": "Sensors",
+      "title": "Alps Alpine and Yaskawa build a five-sense fingertip",
+      "summary": "Alps Alpine is co-developing a capacitive tactile sensor for robot hands with Yaskawa Electric that rolls proximity, contact, pressure, shear and object identification into one fingertip module, so a gripper can adjust before and during contact, according to Alps Alpine. It is still a development project: the sensor was demoed on a Yaskawa hand at RoboNext 2026, with no launch date given, and work continues on making it smaller, thinner and more durable.",
+      "source": "Alps Alpine",
+      "date": "1 Dec 2026",
+      "url": "https://www.alpsalpine.com/cms.media/yasukawa_en_20261201_329cd01342.pdf",
+      "art": "yellow",
+      "artTitle": "Five-sense fingertip"
+    },
+    {
+      "iso": "2026-12-01",
       "chip": "Semiconductors",
       "title": "NVIDIA's IGX Thor clears a TÜV safety audit",
       "summary": "TÜV Rheinland has certified NVIDIA's IGX Thor system-on-a-chip for IEC 61508 functional-safety conformity, according to NVIDIA, which pairs the chip with safety software in its Halos platform for robot makers. NVIDIA says Agility is building IGX Thor and Halos into Digit 5's human-detection safety system; the certificate covers the chip, so robot makers must still certify their complete machines.",
