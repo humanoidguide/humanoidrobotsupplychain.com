@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-07",
+      "chip": "Semiconductors",
+      "title": "Innoscience puts GaN inside Uniontec's humanoid joints",
+      "summary": "Innoscience and Uniontec Intelligent have built a gallium-nitride motor drive into the Dexa Cyclo cycloidal joint modules for humanoid shoulders, elbows, hips and knees. According to Innoscience, it halves conversion losses and makes the whole module 15–20% smaller, though the test conditions behind the loss figure have not been published.",
+      "source": "humanoid.guide",
+      "date": "7 Dec 2026",
+      "url": "https://humanoid.guide/innoscience-brings-gan-motor-drives-to-dexa-cyclo-humanoid-joints/?utm_source=microsite&utm_medium=referral&utm_campaign=sc2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/image-8.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-12-04",
       "chip": "Trade Policy",
       "title": "FCC rule pushes robots toward 65% US-made parts",
