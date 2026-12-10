@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-09",
+      "chip": "End Effectors",
+      "title": "Hyperhands brings a 37-DoF tendon hand to market with Lens Technology",
+      "summary": "Hunan-backed Hyperhands has shown its F1 tendon-driven hand, with 37 degrees of freedom and joints built without pins, plus a lighter 610 g L1 hand rated for up to 25 kg, according to the company. Apple glass supplier Lens Technology is its manufacturing partner, and Hyperhands signed cooperation agreements in Dubai with UAE University and Lumos Robotics, among others – though no order volumes were disclosed.",
+      "source": "Hyperhands (PR Newswire)",
+      "date": "9 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/hyperhands-debuts-world-first-pin-free-tendon-driven-f1-dexterous-hand-at-gitex-global-2026-bringing-commercial-orders-and-global-ambitions-to-dubai-302962120.html",
+      "image": "https://mmx.prnewswire.com/media/MS2050826/20261209071855EST_image_1.jpg?id=OA3122837&p=medium",
+      "credit": "Image © Hyperhands"
+    },
+    {
       "iso": "2026-12-07",
       "chip": "Semiconductors",
       "title": "Innoscience puts GaN inside Uniontec's humanoid joints",
