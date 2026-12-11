@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-10",
+      "chip": "Actuators",
+      "title": "Ti5 Robot runs ten joint-module lines at 90 seconds a module",
+      "summary": "Shanghai's Ti5 Robot says all ten of its automated assembly lines for humanoid joint modules are now in production, each finishing a module every 90 seconds across 80,000 m² of plants. Making motors, bearings and precision parts in-house cuts the cost of a complete module by more than 60% versus buying them in, according to the company.",
+      "source": "Ti5 Robot (PR Newswire)",
+      "date": "10 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/ti5-robot-brings-all-10-automated-joint-module-assembly-lines-into-production-302962646.html",
+      "image": "https://mmx.prnewswire.com/media/MS2050547/20261208221101EST_image_1.jpg?id=OA3122219",
+      "credit": "Image © Ti5 Robot"
+    },
+    {
       "iso": "2026-12-09",
       "chip": "End Effectors",
       "title": "Hyperhands brings a 37-DoF tendon hand to market with Lens Technology",
