@@ -15,6 +15,17 @@
     },
     {
       "iso": "2026-12-09",
+      "chip": "Rare Earths",
+      "title": "Brussels starts its supply-security push with magnets",
+      "summary": "The European Commission's DiversifyEU plan makes rare-earth permanent magnets – a core input for the motors in humanoid joints – its first use case, noting the EU relies on a single supplier for 92% of its magnet supply. It plans €50 million in 2027 for price support to EU buyers who source magnets elsewhere, plus a proposal by Q2 2027 to restrict exports of magnet scrap and waste.",
+      "source": "European Commission",
+      "date": "9 Dec 2026",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-17072-2026-INIT/en/pdf",
+      "art": "yellow",
+      "artTitle": "EU bets on magnets"
+    },
+    {
+      "iso": "2026-12-09",
       "chip": "End Effectors",
       "title": "Hyperhands brings a 37-DoF tendon hand to market with Lens Technology",
       "summary": "Hunan-backed Hyperhands has shown its F1 tendon-driven hand, with 37 degrees of freedom and joints built without pins, plus a lighter 610 g L1 hand rated for up to 25 kg, according to the company. Apple glass supplier Lens Technology is its manufacturing partner, and Hyperhands signed cooperation agreements in Dubai with UAE University and Lumos Robotics, among others – though no order volumes were disclosed.",
