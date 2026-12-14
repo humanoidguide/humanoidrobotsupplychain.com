@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-12",
+      "chip": "Displays",
+      "title": "LG Display builds a face for humanoids",
+      "summary": "LG Display will bring what it calls the world's first Real-Face Display for humanoid robots to CES 2027 – a panel that switches expressions in software alone, with no added hardware, and uses eye tracking to hold the robot's gaze as a person moves around it. It won a CES 2027 Innovation Award in robotics, according to the company, which hasn't named a panel type, price or robot-maker customer.",
+      "source": "LG Display (PR Newswire)",
+      "date": "12 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/lg-display-brings-breakthrough-robot-face-to-ces-2027-unveiling-next-generation-mobility-display-solutions-302966009.html",
+      "image": "https://mmx.prnewswire.com/media/MS2052254/20261210210325EST_image_1.jpg?id=OA3126906",
+      "credit": "Image © LG Display"
+    },
+    {
       "iso": "2026-12-10",
       "chip": "Actuators",
       "title": "Ti5 Robot runs ten joint-module lines at 90 seconds a module",
