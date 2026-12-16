@@ -15,6 +15,17 @@
     },
     {
       "iso": "2026-12-14",
+      "chip": "Semiconductors",
+      "title": "donut robotics designs its own humanoid AI chip",
+      "summary": "Tokyo's donut robotics has shown Gamma, an inference chip that runs AI on the robot itself; an FPGA prototype generated 4,834 tokens per second on a small language model against 795 on an NVIDIA H100, according to the company. Field use is planned for the second half of 2027 and mass production for 2029, and donut says it is in talks with an unnamed major Japanese chipmaker to build it.",
+      "source": "donut robotics (EIN Presswire)",
+      "date": "14 Dec 2026",
+      "url": "https://www.einpresswire.com/article/961076719/japan-s-donut-robotics-unveils-new-humanoid-and-ai-chip-with-6x-speed-1-20-power-use",
+      "art": "dark",
+      "artTitle": "A chip of its own"
+    },
+    {
+      "iso": "2026-12-14",
       "chip": "Materials",
       "title": "DNP brings its printing films to humanoid skin",
       "summary": "Dai Nippon Printing has signed a memorandum with Tokyo humanoid startup Atom to apply its functional films, precision moulding and mass-production know-how to robot exteriors – tougher, stain-resistant, easy-to-swap skins – and to study film-moulded tactile and contact-sensing parts, heat dissipation and weight cuts, according to the companies. Robots and parts will be trialled first at DNP's own sites; no volumes, money or timeline have been set.",
