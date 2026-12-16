@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-15",
+      "chip": "Components",
+      "title": "NN, Inc. ramps up hand and joint parts for a humanoid maker",
+      "summary": "US precision manufacturer NN, Inc. (Nasdaq: NNBR) says it has won several awards from one of the world's leading humanoid makers, which it won't name, and began ramping production in Q4 on new 5-axis milling centres. It makes motion-control parts for actuators and dexterous hands, including tendon-driven hand systems and gear sets for wrists, elbows and shoulders. CEO Harold Bevis wants humanoids to become another $50 million market for NN; order sizes are not disclosed.",
+      "source": "NN, Inc.",
+      "date": "15 Dec 2026",
+      "url": "https://investors.nninc.com/news-releases/news-release-details/nn-inc-announces-new-business-wins-and-ramp-humanoid-ai-robotics",
+      "art": "dark",
+      "artTitle": "Parts for hands"
+    },
+    {
       "iso": "2026-12-14",
       "chip": "Materials",
       "title": "DNP brings its printing films to humanoid skin",
