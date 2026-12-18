@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-17",
+      "chip": "Sensors",
+      "title": "Upbeat Technology gives robot fingertips a sense of slip",
+      "summary": "Taiwan’s Upbeat Technology has a 20 × 20 mm module that pairs its UPM01D MEMS vibration sensor with its UP201 RISC-V AI chip, letting dexterous hands feel an object start to slip and run the inference on-board, according to the company. The sensor is in mass production and the chip is shipping; Upbeat will demo the module at CES 2027 and is exploring motor-monitoring work with ASUS.",
+      "source": "Upbeat Technology (PR Newswire)",
+      "date": "17 Dec 2026",
+      "url": "https://www.prnewswire.com/apac/news-releases/upbeat-technology-debuts-trina-twins-at-ces-2027-to-help-humanoid-robots-detect-slip-before-objects-fall-302970044.html",
+      "image": "https://mmx.prnewswire.com/media/MS2055509/Upbeat-Technology-Image.jpg?id=OA3136111&p=medium",
+      "credit": "Image © Upbeat Technology"
+    },
+    {
       "iso": "2026-12-15",
       "chip": "Manufacturing",
       "title": "NITTOKU's humanoid motor-line orders reach ¥23.9bn",
