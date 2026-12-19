@@ -25,17 +25,6 @@
       "credit": "Image © RomoDynamics"
     },
     {
-      "iso": "2026-12-16",
-      "chip": "Safety",
-      "title": "Mantis Robotics sells its safety stack to humanoid makers",
-      "summary": "Mantis Robotics is opening its Reflex Engine, made up of body-mounted people-detection sensors with a nine-metre range, edge compute and a certified safety controller, to any robot maker. According to the company, the safety functions are validated at system level to PL d under ISO 13849 and ISO 10218, and it is integrating the stack with humanoid and mobile-manipulator makers it won't name yet.",
-      "source": "Mantis Robotics (PR Newswire)",
-      "date": "16 Dec 2026",
-      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
-      "art": "yellow",
-      "artTitle": "Reflexes for hire"
-    },
-    {
       "iso": "2026-12-17",
       "chip": "Sensors",
       "title": "Upbeat Technology gives robot fingertips a sense of slip",
@@ -45,6 +34,17 @@
       "url": "https://www.prnewswire.com/apac/news-releases/upbeat-technology-debuts-trina-twins-at-ces-2027-to-help-humanoid-robots-detect-slip-before-objects-fall-302970044.html",
       "image": "https://mmx.prnewswire.com/media/MS2055509/Upbeat-Technology-Image.jpg?id=OA3136111&p=medium",
       "credit": "Image © Upbeat Technology"
+    },
+    {
+      "iso": "2026-12-16",
+      "chip": "Safety",
+      "title": "Mantis Robotics sells its safety stack to humanoid makers",
+      "summary": "Mantis Robotics is opening its Reflex Engine, made up of body-mounted people-detection sensors with a nine-metre range, edge compute and a certified safety controller, to any robot maker. According to the company, the safety functions are validated at system level to PL d under ISO 13849 and ISO 10218, and it is integrating the stack with humanoid and mobile-manipulator makers it won't name yet.",
+      "source": "Mantis Robotics (PR Newswire)",
+      "date": "16 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
+      "art": "yellow",
+      "artTitle": "Reflexes for hire"
     },
     {
       "iso": "2026-12-15",
