@@ -4,6 +4,39 @@
   "items": [
     {
       "iso": "2026-12-17",
+      "chip": "Semiconductors",
+      "title": "Micron counts humanoids as its next memory customers",
+      "summary": "Micron CEO Sanjay Mehrotra told analysts on the company's fiscal Q1 call that customers expect the humanoid and advanced industrial robot market to reach multiple millions of units a year by 2030, and that high-end humanoid platforms already need more than 100GB of DRAM plus multiple terabytes of storage.",
+      "source": "CNBC",
+      "date": "17 Dec 2026",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "art": "dark",
+      "artTitle": "100GB per robot"
+    },
+    {
+      "iso": "2026-12-17",
+      "chip": "Actuators",
+      "title": "RomoDynamics launches eight planetary joints, starting with RoboParty's RP1",
+      "summary": "Shanghai's RomoDynamics, founded in March, has launched four production ROMOMO planetary actuators and four lower-cost EDU modules with 30–160 N·m peak torque. Motor, two-stage gearbox, dual encoders and driver sit in one housing, with CAN FD and open mechanical drawings. The ROMOMO units already power RoboParty's RP1 humanoid, according to the company, which gives no prices or production capacity.",
+      "source": "RomoDynamics (PR Newswire)",
+      "date": "17 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/inside-the-muscles-behind-a-720-humanoid-corkscrew-romodynamics-launches-romomo-high-performance-planetary-actuators-302970901.html",
+      "image": "https://mmx.prnewswire.com/media/MS2055933/20261217075501EST_image_1.jpg?id=OA3136989",
+      "credit": "Image © RomoDynamics"
+    },
+    {
+      "iso": "2026-12-16",
+      "chip": "Safety",
+      "title": "Mantis Robotics sells its safety stack to humanoid makers",
+      "summary": "Mantis Robotics is opening its Reflex Engine, made up of body-mounted people-detection sensors with a nine-metre range, edge compute and a certified safety controller, to any robot maker. According to the company, the safety functions are validated at system level to PL d under ISO 13849 and ISO 10218, and it is integrating the stack with humanoid and mobile-manipulator makers it won't name yet.",
+      "source": "Mantis Robotics (PR Newswire)",
+      "date": "16 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/mantis-robotics-adds-reflexes-to-physical-ai-robots-certified-embedded-safety-now-available-for-mobile-manipulators-and-humanoids-302969300.html",
+      "art": "yellow",
+      "artTitle": "Reflexes for hire"
+    },
+    {
+      "iso": "2026-12-17",
       "chip": "Sensors",
       "title": "Upbeat Technology gives robot fingertips a sense of slip",
       "summary": "Taiwan’s Upbeat Technology has a 20 × 20 mm module that pairs its UPM01D MEMS vibration sensor with its UP201 RISC-V AI chip, letting dexterous hands feel an object start to slip and run the inference on-board, according to the company. The sensor is in mass production and the chip is shipping; Upbeat will demo the module at CES 2027 and is exploring motor-monitoring work with ASUS.",
