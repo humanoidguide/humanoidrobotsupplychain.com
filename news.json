@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-23",
+      "chip": "Sensors",
+      "title": "RoboSense's safety-rated 3D lidar targets wheeled humanoids",
+      "summary": "Safety Airy folds navigation, obstacle avoidance and certified safeguarding into one 96-beam sensor, with TÜV Rheinland certification to SIL 2 and PL d. RoboSense calls it the first 3D safety lidar, lists wheeled humanoids alongside forklifts and mobile robots as targets, and says customer deliveries have started.",
+      "source": "RoboSense (PR Newswire)",
+      "date": "23 Dec 2026",
+      "url": "https://prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
+      "image": "https://mmx.prnewswire.com/media/MS2058093/20261223032506EST_image_1.jpg?id=OA3143028&p=medium",
+      "credit": "Image © RoboSense"
+    },
+    {
       "iso": "2026-12-22",
       "chip": "End Effectors",
       "title": "Yeah Hand v1.2 is an open-source robot hand for $545",
