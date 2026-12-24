@@ -4,6 +4,28 @@
   "items": [
     {
       "iso": "2026-12-23",
+      "chip": "Manufacturing",
+      "title": "Germany clears Tesla to buy parts of EMAG",
+      "summary": "The Federal Cartel Office has approved Tesla's purchase of selected EMAG assets: high-precision machine tools, electrochemical machining and laser systems, plus the related IP and staff. Tesla uses such machines to make parts for products including humanoid robots, and the regulator says rivals can still turn to other toolmakers or component suppliers.",
+      "source": "Bundeskartellamt",
+      "date": "23 Dec 2026",
+      "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2026/12_23_2026_Tesla_EMAG.html",
+      "image": "https://cdn.emag.com/fileadmin/_processed_/0/a/csm_Wave_Generator_with_Internal_Geometry_687x618_5bccfc1ebc.jpg",
+      "credit": "Image © EMAG"
+    },
+    {
+      "iso": "2026-12-23",
+      "chip": "End Effectors",
+      "title": "BionIT Labs takes its prosthetic hand to humanoids",
+      "summary": "About 300 people already use the Italian company's Adam's Hand every day, with a single motor driving four fingers. Now a version for robot arms and humanoids is in technical evaluation with several European humanoid makers, according to investor CDP Venture Capital, and an arm-mounted demonstrator with STMicroelectronics sensing is due at CES 2027.",
+      "source": "CDP Venture Capital",
+      "date": "23 Dec 2026",
+      "url": "https://www.cdpventurecapital.it/en/news.page?contentId=COM53168",
+      "art": "green",
+      "artTitle": "Prosthetic to robot"
+    },
+    {
+      "iso": "2026-12-23",
       "chip": "Rare Earths",
       "title": "China weighs a rare-earth ban as the trade truce gets six more months",
       "summary": "Beijing is considering broader rare-earth export curbs, possibly an outright ban, amid a standoff over a US chip export bill, CNBC writes, citing a Reuters report. It's a threat, not a rule – and the same day Washington and Beijing extended their truce from 10 January to 10 July.",
