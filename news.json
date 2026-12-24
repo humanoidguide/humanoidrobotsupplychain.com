@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-23",
+      "chip": "Rare Earths",
+      "title": "China weighs a rare-earth ban as the trade truce gets six more months",
+      "summary": "Beijing is considering broader rare-earth export curbs, possibly an outright ban, amid a standoff over a US chip export bill, CNBC writes, citing a Reuters report. It's a threat, not a rule – and the same day Washington and Beijing extended their truce from 10 January to 10 July.",
+      "source": "CNBC",
+      "date": "23 Dec 2026",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "art": "dark",
+      "artTitle": "Rare-earth standoff"
+    },
+    {
+      "iso": "2026-12-23",
       "chip": "Sensors",
       "title": "RoboSense's safety-rated 3D lidar targets wheeled humanoids",
       "summary": "Safety Airy folds navigation, obstacle avoidance and certified safeguarding into one 96-beam sensor, with TÜV Rheinland certification to SIL 2 and PL d. RoboSense calls it the first 3D safety lidar, lists wheeled humanoids alongside forklifts and mobile robots as targets, and says customer deliveries have started.",
