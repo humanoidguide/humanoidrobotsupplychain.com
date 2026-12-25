@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-25",
+      "chip": "End Effectors",
+      "title": "GMO brings PSYONIC's Ability Hand to Japan's humanoids",
+      "summary": "GMO AI & Robotics has signed on as exclusive Japanese distributor of the prosthetics-derived hand for humanoid use, with orders open now and deliveries planned from January 2027. The five-fingered hand has 30 touch sensors and weighs from 440 g, and four of its fingers can be swapped one by one; prices are by quote only.",
+      "source": "GMO Internet Group (PR TIMES)",
+      "date": "25 Dec 2026",
+      "url": "https://prtimes.com/main/html/rd/p/000005640.000000136.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/136/5640/136-5640-b36c3a2ea7ef9ff90fd7d3f25cf4fc4b-1920x1080.jpg",
+      "credit": "Image © GMO Internet Group"
+    },
+    {
       "iso": "2026-12-24",
       "chip": "Semiconductors",
       "title": "Renesas and Atom plan chips for a Japanese humanoid",
