@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-24",
+      "chip": "Semiconductors",
+      "title": "Renesas and Atom plan chips for a Japanese humanoid",
+      "summary": "A basic agreement has the two companies studying semiconductors for AI inference, motor control, sensing, communication and power management, with Tokyo startup Atom supplying requirements and testing as an early user. They also plan to pilot Atom's humanoids in Renesas chip plants, on jobs such as moving materials and inspecting equipment; no dates or volumes are given.",
+      "source": "Atom (PR TIMES)",
+      "date": "24 Dec 2026",
+      "url": "https://prtimes.com/main/html/rd/p/000000011.000172692.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/172692/11/172692-11-6b93a23eff4458f87ac50ab44f423d25-2554x1438.png",
+      "credit": "Image © Atom"
+    },
+    {
       "iso": "2026-12-23",
       "chip": "Manufacturing",
       "title": "Germany clears Tesla to buy parts of EMAG",
