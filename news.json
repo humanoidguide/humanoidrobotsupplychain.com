@@ -3,6 +3,17 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-26",
+      "chip": "End Effectors",
+      "title": "X Square's TwinDEX pairs a robot hand with one you wear",
+      "summary": "A person wears one three-fingered hand to record demonstrations, and a matching robot hand repeats the work. Humanoid.guide lists the Shenzhen company's prototype at $15,000, but buyers should check whether that covers both hands.",
+      "source": "humanoid.guide",
+      "date": "26 Dec 2026",
+      "url": "https://humanoid.guide/welcome-twindex/?utm_source=microsite&utm_medium=referral&utm_campaign=sc2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-43.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
       "iso": "2026-12-25",
       "chip": "End Effectors",
       "title": "UMA's Astro V0 hand keeps its motors out of the fingers",
@@ -89,6 +100,17 @@
       "url": "https://prnewswire.com/news-releases/robosense-launches-safety-airy-the-worlds-first-3d-safety-lidar-certified-by-tuv-rheinland-302974308.html",
       "image": "https://mmx.prnewswire.com/media/MS2058093/20261223032506EST_image_1.jpg?id=OA3143028&p=medium",
       "credit": "Image © RoboSense"
+    },
+    {
+      "iso": "2026-12-22",
+      "chip": "Batteries",
+      "title": "Schaeffler's solid-state battery will power a humanoid at CES",
+      "summary": "Noble Machines' Moby will run entirely on Schaeffler's all-solid-state cells and pack at CES 2027, a first for the supplier, according to Schaeffler. It points to potential gains in safety, weight and charging speed, but the announcement gives no capacity, energy density or runtime.",
+      "source": "Schaeffler",
+      "date": "22 Dec 2026",
+      "url": "https://www.schaeffler.us/us/news_media/press_releases/press_releases_detail.jsp?id=88230465",
+      "art": "yellow",
+      "artTitle": "Solid-state Moby"
     },
     {
       "iso": "2026-12-22",
