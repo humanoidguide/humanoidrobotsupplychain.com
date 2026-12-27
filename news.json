@@ -31,7 +31,7 @@
       "summary": "The Paris company's 21-DoF robot hand mixes tendons with direct drive, housing motors and gearboxes in the palm and forearm. Humanoid.guide lists it at $25,000 and still describes it as a prototype, so buyers should confirm price and delivery terms.",
       "source": "humanoid.guide",
       "date": "25 Dec 2026",
-      "url": "https://humanoid.guide/welcome-astro-v0/?utm_source=microsite&utm_medium=referral&utm_campaign=sc2026&utm_content=briefing",
+      "url": "https://humanoid.guide/product/astro-v0/?utm_source=microsite&utm_medium=referral&utm_campaign=sc2026&utm_content=briefing",
       "image": "https://humanoid.guide/wp-content/uploads/2026/12/screenshot-39.jpg",
       "credit": "Image © Humanoid Guide"
     },
@@ -60,8 +60,8 @@
     {
       "iso": "2026-12-23",
       "chip": "Manufacturing",
-      "title": "FFR starts pilot robot assembly in San Bernardino",
-      "summary": "Faraday Future's robotics unit has begun engineering, pilot assembly and testing at an 11,770 sq ft California site, its second US workshop. It is targeting capacity for 10,000 robots a year, according to the company, but gives no date and is still finalizing a long-term lease.",
+      "title": "FFR opens a pilot robot assembly site in San Bernardino",
+      "summary": "Faraday Future's robotics unit has begun operations at an 11,770 sq ft California site, its second US workshop, which will handle engineering, pilot assembly and testing. It is targeting capacity for 10,000 robots a year, according to the company, but gives no date and is still finalizing a long-term lease.",
       "source": "FF EAI Robotics (PR Newswire)",
       "date": "23 Dec 2026",
       "url": "https://www.prnewswire.com/news-releases/ff-robotics-ffr-begins-operations-at-new-robotics-manufacturing-facility-advancing-phase-two-of-its-built-in-usa-acceleration-program-302974120.html",
