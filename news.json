@@ -4,6 +4,17 @@
   "items": [
     {
       "iso": "2026-12-29",
+      "chip": "End Effectors",
+      "title": "RYSEN will unveil a new robot hand at CES",
+      "summary": "The Shenzhen company isn't sharing details of the new hand before the show. Its current APEX HAND, with 16 active degrees of freedom, is in mass production, and volume shipments began in the first half of 2026, according to RYSEN.",
+      "source": "RYSEN Robotics (GlobeNewswire)",
+      "date": "29 Dec 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/28/3427801/0/en/rysen-robotics-to-showcase-a-new-dexterous-robotic-hand-at-ces-2027.html",
+      "art": "green",
+      "artTitle": "RYSEN's next hand"
+    },
+    {
+      "iso": "2026-12-29",
       "chip": "Materials",
       "title": "Niron takes its rare-earth-free magnets to CES",
       "summary": "The Minneapolis company will show motors, speakers and a Moog defense actuator built around iron nitride magnets. Robots don't get a mention. A 1,500-ton plant is under construction in Minnesota, and a second in Alabama, for up to 10,000 tons a year, is due to start in 2029, according to Niron.",
