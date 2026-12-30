@@ -3,6 +3,28 @@
   "topic": "humanoid robot supply chain: components, suppliers, actuators, sensors, batteries, semiconductors, end effectors, manufacturing, materials, trade policy",
   "items": [
     {
+      "iso": "2026-12-29",
+      "chip": "Materials",
+      "title": "Niron takes its rare-earth-free magnets to CES",
+      "summary": "The Minneapolis company will show motors, speakers and a Moog defense actuator built around iron nitride magnets. Robots don't get a mention. A 1,500-ton plant is under construction in Minnesota, and a second in Alabama, for up to 10,000 tons a year, is due to start in 2029, according to Niron.",
+      "source": "Niron Magnetics (PR Newswire)",
+      "date": "29 Dec 2026",
+      "url": "https://prnewswire.com/news-releases/niron-magnetics-to-showcase-rare-earth-free-motors-actuators-and-speakers-at-ces-2027-302975816.html",
+      "image": "https://mmx.prnewswire.com/media/MS2058951/Niron-Magnetics-Inc-Demo-Photo.jpg?id=OA3145137&p=medium",
+      "credit": "Image © Niron Magnetics"
+    },
+    {
+      "iso": "2026-12-28",
+      "chip": "Trade Policy",
+      "title": "US chip curbs become law on 1 January, unsigned",
+      "summary": "Trump refused to sign the Export Controls Modernization Act, but it takes effect without him. Beijing has vowed to retaliate, and analysts tell CNBC that restricting rare-earth exports is one of its options.",
+      "source": "CNBC",
+      "date": "28 Dec 2026",
+      "url": "https://cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+      "art": "yellow",
+      "artTitle": "Chip curbs, magnet risk"
+    },
+    {
       "iso": "2026-12-27",
       "chip": "End Effectors",
       "title": "Chestnut's direct-drive Aero Hand lists at $1,200",
