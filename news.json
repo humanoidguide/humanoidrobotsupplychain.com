@@ -5,6 +5,17 @@
     {
       "iso": "2027-01-01",
       "chip": "End Effectors",
+      "title": "Chestnut's Aero Hand Open is a $314 kit you print yourself",
+      "summary": "Tendons and motors drive five mostly 3D-printed fingers, and the CAD files, schematics and firmware are on GitHub. Grip is the trade-off – one out of five for strength, and a humanoid.guide Hand Score of 3 out of 10.",
+      "source": "humanoid.guide",
+      "date": "1 Jan 2027",
+      "url": "https://humanoid.guide/welcome-aero-hand-open/?utm_source=microsite&utm_medium=referral&utm_campaign=sc2026&utm_content=briefing",
+      "image": "https://humanoid.guide/wp-content/uploads/2027/01/screenshot-3.jpg",
+      "credit": "Image © Humanoid Guide"
+    },
+    {
+      "iso": "2027-01-01",
+      "chip": "End Effectors",
       "title": "TheoHand's Eco12 lists at $2,500",
       "summary": "Five fingers, 12 degrees of freedom – seven of them active – and a weight of 0.5 kg. The Chinese hand is in production and aimed at teleoperation, demos and research, not heavy lifting. Humanoid.guide's Hand Score: 4 out of 10.",
       "source": "humanoid.guide",
